@@ -1,0 +1,85 @@
+name: Verify bundle
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Verify bundle (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Fetch current Roblox API dump
+        run: node scripts/fetch_api_dump.mjs
+
+      - name: Run bundle verifier
+        run: node scripts/verify_bundle.mjs
+
+      - name: Build skill archive
+        run: node scripts/package_skill.mjs
+
+      - name: Upload skill archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: roblox-apex_skill_node_${{ matrix.node }}
+          path: dist/roblox-apex.skill
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Build Studio plugin
+        run: node scripts/build_plugin.mjs --out dist/Apex.rbxmx
+
+      - name: Check the prebuilt plugin is current
+        run: cmp plugin/dist/Apex.rbxmx dist/Apex.rbxmx
+
+  syntax:
+    name: Luau syntax and runtime specs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LUAU_VERSION: "0.751"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Download the Luau CLI
+        run: |
+          curl -fsSL -o luau.zip "https://github.com/luau-lang/luau/releases/download/${LUAU_VERSION}/luau-ubuntu.zip"
+          unzip -q luau.zip -d luau
+          chmod +x luau/luau-compile luau/luau
+
+      - name: Check Luau syntax
+        run: node scripts/check_luau.mjs --compiler luau/luau-compile
+
+      - name: Run pattern runtime specs
+        run: node scripts/test_patterns.mjs --luau luau/luau

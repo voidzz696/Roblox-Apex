@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a reproducible problem in the skill, prompt, patterns, plugin, tests, or scripts.
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste API keys, cookies, private game data, or live exploit payloads. For repository security issues, follow `SECURITY.md` in the repository root instead of opening a public issue.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the repository is affected?
+      options:
+        - Bundle verifier (scripts/verify_bundle.mjs)
+        - Luau syntax check (scripts/check_luau.mjs)
+        - Pattern runtime specs (scripts/test_patterns.mjs or tests/)
+        - A Luau pattern in patterns/
+        - Studio plugin (plugin/)
+        - Skill content (SKILL.md, agents/, references/, assets/)
+        - Prompt content (prompt/)
+        - CI, packaging, or repository tooling
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or release
+      description: Commit hash, branch, or release version where you observed the problem.
+      placeholder: "commit hash, branch, or release tag"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction
+      description: Minimal, ordered steps or a command that reliably shows the problem.
+      placeholder: |
+        1. Run `node scripts/test_patterns.mjs --luau path/to/luau`
+        2. Observe the failing spec or output
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened, and which contract or doc says so?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Include the full error text when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node version, Luau CLI version (if relevant), and Roblox Studio version (if relevant).
+      placeholder: "Windows 11, Node 22.12, Luau 0.751, Studio 2026.11"
+    validations:
+      required: false
+  - type: textarea
+    id: checks
+    attributes:
+      label: Checks already run
+      description: Paste the relevant tail of `node scripts/verify_bundle.mjs` or the failing command output.
+      placeholder: "OK  ... files, 0 failure(s), 0 warning(s)"
+    validations:
+      required: false

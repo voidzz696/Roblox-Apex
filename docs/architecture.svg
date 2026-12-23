@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="apex-title apex-desc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+  <title id="apex-title">Roblox Apex architecture</title>
+  <desc id="apex-desc">The APEX Prompt v5 and the roblox-apex skill are two artifacts that share one production standard: truth tiers, server authority, contact-frame timing, and honest evidence.</desc>
+  <defs>
+    <linearGradient id="apex-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1019"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="apex-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="439" rx="18" fill="url(#apex-bg)" stroke="#1f2937"/>
+
+  <!-- Header -->
+  <text x="40" y="42" fill="#7dd3fc" font-size="12" font-weight="700" letter-spacing="3">ROBLOX APEX</text>
+  <text x="40" y="78" fill="#f8fafc" font-size="27" font-weight="700">Two artifacts. One production standard.</text>
+  <rect x="786" y="24" width="74" height="24" rx="12" fill="#131a27" stroke="#2b3648"/>
+  <text x="823" y="40" fill="#cbd5e1" font-size="11" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">v5.0.0</text>
+
+  <!-- Left card: APEX Prompt -->
+  <rect x="40" y="100" width="392" height="204" rx="12" fill="#131a27" stroke="#263144"/>
+  <rect x="40" y="100" width="392" height="4" rx="2" fill="#fbbf24"/>
+  <text x="62" y="132" fill="#fbbf24" font-size="11" font-weight="700" letter-spacing="2">THE APEX PROMPT V5</text>
+  <text x="62" y="156" fill="#f8fafc" font-size="15" font-weight="600" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">prompt/APEX_PROMPT.md</text>
+  <text x="62" y="176" fill="#94a3b8" font-size="12">Any model or coding agent · one paste-in manual</text>
+  <circle cx="66" cy="208" r="3" fill="#fbbf24"/>
+  <text x="78" y="212" fill="#cbd5e1" font-size="12.5">Quick Card + Core 50 · §0 Router</text>
+  <circle cx="66" cy="230" r="3" fill="#fbbf24"/>
+  <text x="78" y="234" fill="#cbd5e1" font-size="12.5">§9 Disciplines: art, feel, combat, economy, a11y</text>
+  <circle cx="66" cy="252" r="3" fill="#fbbf24"/>
+  <text x="78" y="256" fill="#cbd5e1" font-size="12.5">§10 Engineering · recipes A–L · verified API ledger</text>
+  <circle cx="66" cy="274" r="3" fill="#fbbf24"/>
+  <text x="78" y="278" fill="#cbd5e1" font-size="12.5">Failure library · genre blueprints · self-test</text>
+
+  <!-- Right card: skill -->
+  <rect x="468" y="100" width="392" height="204" rx="12" fill="#131a27" stroke="#263144"/>
+  <rect x="468" y="100" width="392" height="4" rx="2" fill="#a78bfa"/>
+  <text x="490" y="132" fill="#a78bfa" font-size="11" font-weight="700" letter-spacing="2">THE CLAUDE SKILL</text>
+  <text x="490" y="156" fill="#f8fafc" font-size="15" font-weight="600" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">SKILL.md + folders</text>
+  <text x="490" y="176" fill="#94a3b8" font-size="12">Claude · loads only what the task needs</text>
+  <circle cx="494" cy="208" r="3" fill="#a78bfa"/>
+  <text x="506" y="212" fill="#cbd5e1" font-size="12.5">Workflow · Art Direction Contract · slop audit</text>
+  <circle cx="494" cy="230" r="3" fill="#a78bfa"/>
+  <text x="506" y="234" fill="#cbd5e1" font-size="12.5">45 agent roles · 37 references · 8 recipe files</text>
+  <circle cx="494" cy="252" r="3" fill="#a78bfa"/>
+  <text x="506" y="256" fill="#cbd5e1" font-size="12.5">19 Luau patterns · 27 templates · Studio plugin</text>
+  <circle cx="494" cy="274" r="3" fill="#a78bfa"/>
+  <text x="506" y="278" fill="#cbd5e1" font-size="12.5">29 evals + a shared rubric for regression checks</text>
+
+  <!-- Connectors -->
+  <line x1="236" y1="304" x2="236" y2="350" stroke="#475569" stroke-width="1.5" marker-end="url(#apex-arrow)"/>
+  <line x1="664" y1="304" x2="664" y2="350" stroke="#475569" stroke-width="1.5" marker-end="url(#apex-arrow)"/>
+
+  <!-- Shared standard -->
+  <rect x="40" y="358" width="820" height="58" rx="12" fill="#0f172a" stroke="#263144"/>
+  <text x="450" y="382" fill="#e2e8f0" font-size="12.5" text-anchor="middle">LAW · MEASURED · HEURISTIC · TUNE&#160;&#160;&#160;|&#160;&#160;&#160;Server authority · contact-frame timing · no invented APIs</text>
+  <text x="450" y="401" fill="#7c8aa0" font-size="11" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">checked with scripts/verify_bundle.mjs, scripts/check_luau.mjs, and scripts/test_patterns.mjs</text>
+</svg>

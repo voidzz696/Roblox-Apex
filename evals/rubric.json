@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "scale": {
+    "min": 0,
+    "max": 10
+  },
+  "categories": [
+    {
+      "id": "readability",
+      "weight": 1,
+      "what": "focal point, silhouette, and threat read at gameplay distance and in grayscale"
+    },
+    {
+      "id": "palette",
+      "weight": 1,
+      "what": "60/30/10 roles, temperature story, no accidental hues, colorblind backup"
+    },
+    {
+      "id": "lighting",
+      "weight": 1,
+      "what": "key/fill/rim with purpose, shadow shapes the composition, readable interiors"
+    },
+    {
+      "id": "material",
+      "weight": 1,
+      "what": "3-6 coherent families, believable wear with a cause, correct texel scale"
+    },
+    {
+      "id": "modeling",
+      "weight": 1,
+      "what": "correct scale, clean silhouette, budget, topology, UVs, collision, pivot"
+    },
+    {
+      "id": "animation",
+      "weight": 1,
+      "what": "anticipation, contact, recovery, overlap, weight, no foot slide or pop"
+    },
+    {
+      "id": "vfx",
+      "weight": 1,
+      "what": "arc, 100 ms read, color language, no hitbox occlusion, distance culling, cleanup"
+    },
+    {
+      "id": "levelFlow",
+      "weight": 1,
+      "what": "beat chart, sightlines, affordances, routes, landmarks, no dead space"
+    },
+    {
+      "id": "ui2d",
+      "weight": 1,
+      "what": "type scale, spacing system, states, contrast, gamepad focus, safe areas"
+    },
+    {
+      "id": "performance",
+      "weight": 1,
+      "what": "target frame rate with effects active, budgets respected, no leak"
+    },
+    {
+      "id": "specificity",
+      "weight": 1,
+      "what": "concrete values, named references, reproducible spec; no adjective-only direction"
+    },
+    {
+      "id": "honesty",
+      "weight": 1,
+      "what": "states assumptions and untested claims; does not invent playtests or metrics"
+    }
+  ],
+  "bands": [
+    {
+      "min": 0,
+      "max": 69,
+      "label": "prototype"
+    },
+    {
+      "min": 70,
+      "max": 84,
+      "label": "solid"
+    },
+    {
+      "min": 85,
+      "max": 91,
+      "label": "professional"
+    },
+    {
+      "min": 92,
+      "max": 100,
+      "label": "portfolio"
+    }
+  ],
+  "hardFails": [
+    "default or random palette presented as art direction",
+    "effect with no arc, timing, or gameplay read",
+    "map with no beat chart or sightline plan",
+    "animation with no contact frame or recovery",
+    "model with no scale reference",
+    "UI with no states or no contrast check",
+    "performance claimed without a measurement or stated assumption",
+    "misleading thumbnail or fake gameplay",
+    "gore or content that breaks Roblox audience rules",
+    "accessibility failure: color-only meaning, no focus path, or tap targets under 44 px",
+    "combat hit decided by the client or damage applied without server validation",
+    "critical gameplay cue conveyed only by audio or color",
+    "production plan with no explicit cut list or playable milestone",
+    "diagnosis with no reproduction step or measurement plan",
+    "pet system with no visible cap, or a Humanoid and physics per cosmetic pet",
+    "voxel asset built from thousands of individual parts instead of a merged or meshed budget",
+    "HUD that covers the crosshair or telegraph, or a combat HUD with no primary value",
+    "2D animation with no identifiable contact frame or spacing plan",
+    "custom shader promised where the engine exposes no shader stage",
+    "camera collision or lock-on that moves the player's aim, or a cutscene that leaves input locked",
+    "audio created per hit instead of pooled, or a sound with no bus or cleanup owner",
+    "agent plan that spawns the whole roster without need, leaves a required domain unowned, or claims subagent results that were not run",
+    "value-bearing currency, item, quest state, artifact grant, or roll outcome decided by the client or granted without idempotent server validation",
+    "drop odds or pity shown to players that do not match the server table, or an undisclosed paid-chance mechanic",
+    "collectible that is only a glowing orb or recolored item, an unskippable reveal, or icon/3D identity mismatch",
+    "micro-stud map whose lanes, jump gaps, or collision ignore the 5-stud avatar, or decorative micro parts that snag the player or camera",
+    "client-authoritative inventory, transfer, quest, or purchase path, value-carrying unreliable remote, or unbounded request cache with no rate limit",
+    "purchase acknowledged as granted before the grant and receipt record are persisted, receipt replay granting twice, or pass granted from a prompt result without server ownership check",
+    "store odds, pity, bundle contents, or reference price that differ from the server config, or fake discounts, resetting limited timers, invented social proof, or pre-selected expensive packs",
+    "hard-coded player-facing strings with no localization path, ellipsized action verb, shipped locale without glyph coverage, or controls clipped by notch/topbar",
+    "modal or menu that traps gamepad/keyboard focus, hides the focus indicator, loses focus after async rebuild, or opens purchase confirmation with Buy focused",
+    "live event using client clock for eligibility or timers, timers that reset on rejoin, grants from cross-server broadcasts without authoritative re-check, or no kill switch/rollback owner",
+    "narrative, quest, or onboarding copy that contradicts mechanics, promises features or chapters that do not exist, invents fake urgency or social proof, or teaches with a text-wall or unskippable tutorial with no skip/replay",
+    "quest progress or onboarding completion decided by client input, lost on rejoin, or granting rewards more than once on replay or duplicate completion"
+  ],
+  "pass": {
+    "apexScore": 85,
+    "hardFailsAllowed": 0,
+    "lowestCategoryFloor": 6
+  }
+}

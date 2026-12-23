@@ -1,0 +1,19 @@
+{
+  "name": "roblox-apex",
+  "version": "5.0.0",
+  "private": true,
+  "description": "Roblox Apex: the roblox-apex Claude skill and the APEX Prompt v5 (Master Edition) for Roblox game direction, art direction, and engineering.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "verify": "node scripts/verify_bundle.mjs",
+    "verify:api": "node scripts/fetch_api_dump.mjs && node scripts/verify_bundle.mjs",
+    "syntax": "node scripts/check_luau.mjs",
+    "test:patterns": "node scripts/test_patterns.mjs",
+    "package:skill": "node scripts/package_skill.mjs",
+    "build:plugin": "node scripts/build_plugin.mjs",
+    "install:plugin": "node scripts/build_plugin.mjs --install"
+  }
+}
