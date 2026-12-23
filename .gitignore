@@ -1,0 +1,6 @@
+# Packaged skill archive (scripts/package_skill.mjs)
+/dist/
+# Local Roblox API dump for scripts/verify_bundle.mjs
+/.forge/
+node_modules/
+*.log

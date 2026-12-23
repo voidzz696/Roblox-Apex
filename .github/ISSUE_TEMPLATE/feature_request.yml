@@ -1,0 +1,55 @@
+name: Improvement proposal
+description: Propose a specific improvement to the skill, prompt, patterns, plugin, tests, or docs.
+title: "proposal: "
+labels:
+  - enhancement
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the repository should change?
+      options:
+        - Skill workflow or references
+        - Prompt v5 or short form
+        - Agent roster or routing
+        - Luau patterns
+        - Templates or palettes
+        - Studio plugin
+        - Evals or tests
+        - Verifier, syntax checks, CI, or packaging
+        - Documentation or repository structure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or gap
+      description: What fails, drifts, or stays vague today? Be concrete.
+      placeholder: "A specific rule, API, contract, or workflow gap with an example."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should be added, removed, or rewritten? Name the files when you can.
+      placeholder: "Update patterns/README.md and tests/<Name>.spec.luau to cover..."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or verification
+      description: Official Roblox documentation, reproducible tests, measured numbers, or a concrete example that supports the change.
+      placeholder: "Creator Hub link, command output, or before/after behavior."
+    validations:
+      required: false
+  - type: textarea
+    id: limits
+    attributes:
+      label: Risks and unverified parts
+      description: What could break, and what still needs a Studio, device, or live API check?
+      placeholder: "Needs a Studio playtest on the lowest target device; API grounding requires a fresh dump."
+    validations:
+      required: false

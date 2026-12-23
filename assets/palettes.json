@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "note": "Starting palettes and lighting keys. Adjust to the fantasy; keep the roles and the temperature story.",
+  "palettes": {
+    "sunset_foundry": {
+      "fantasy": "warm industrial, rust, late light",
+      "dominant": "#F4E3C1",
+      "secondary": "#C97B4A",
+      "dark": "#2A1B18",
+      "accent": "#7FD1C1",
+      "banned": "#00FF00",
+      "materials": ["Concrete", "CorrodedMetal", "WoodPlanks", "SmoothPlastic"]
+    },
+    "neon_noir": {
+      "fantasy": "wet night, electric signage, deep shadow",
+      "dominant": "#0B0F1A",
+      "secondary": "#1B2A4A",
+      "dark": "#05070C",
+      "accent": "#66F2D5",
+      "danger": "#E23E57",
+      "banned": "#FFFFFF",
+      "materials": ["SmoothPlastic", "Metal", "Glass", "Concrete"]
+    },
+    "overgrown_concrete": {
+      "fantasy": "abandoned, moss, soft daylight",
+      "dominant": "#D9D4C7",
+      "secondary": "#8C9A7B",
+      "dark": "#2B2F2A",
+      "accent": "#E0A458",
+      "banned": "#FF00FF",
+      "materials": ["Concrete", "Grass", "LeafyGrass", "CorrodedMetal"]
+    },
+    "volcanic_ash": {
+      "fantasy": "heat, soot, danger",
+      "dominant": "#1A1514",
+      "secondary": "#3B2A26",
+      "dark": "#0C0908",
+      "accent": "#D96C3B",
+      "highlight": "#F2C14E",
+      "banned": "#00BFFF",
+      "materials": ["Basalt", "CrackedLava", "Rock", "SmoothPlastic"]
+    },
+    "clean_studio": {
+      "fantasy": "readable, friendly, mobile-first",
+      "dominant": "#F2F4F7",
+      "secondary": "#C9D1DB",
+      "dark": "#22303F",
+      "accent": "#4C9AFF",
+      "banned": "#FF0000",
+      "materials": ["SmoothPlastic", "Plastic", "Glass", "Metal"]
+    },
+    "bone_orchard": {
+      "fantasy": "pale, eerie, organic",
+      "dominant": "#E8E1D3",
+      "secondary": "#B9AE9A",
+      "dark": "#2F2A25",
+      "accent": "#8E3B46",
+      "banned": "#00FF00",
+      "materials": ["Limestone", "Wood", "Fabric", "SmoothPlastic"]
+    }
+  },
+  "lighting_presets": {
+    "golden_hour": {
+      "ClockTime": 17.2,
+      "Brightness": 2.2,
+      "Ambient": "#6B5A4A",
+      "OutdoorAmbient": "#8A7A6A",
+      "ColorShift_Top": "#FFD9A0",
+      "ColorShift_Bottom": "#3A2A2A",
+      "ExposureCompensation": 0.1,
+      "EnvironmentDiffuseScale": 0.4,
+      "EnvironmentSpecularScale": 0.5,
+      "GlobalShadows": true,
+      "ShadowSoftness": 0.3,
+      "Atmosphere": {"Density": 0.32, "Offset": 0.1, "Color": "#F4C9A0", "Decay": "#6B4A3A", "Glare": 0.15, "Haze": 1.2},
+      "Bloom": {"Intensity": 0.45, "Size": 24, "Threshold": 1.8},
+      "ColorCorrection": {"Brightness": 0.02, "Contrast": 0.08, "Saturation": 0.05, "TintColor": "#FFF2E0"},
+      "SunRays": {"Intensity": 0.08, "Spread": 0.8}
+    },
+    "neon_night": {
+      "ClockTime": 0.2,
+      "Brightness": 1.2,
+      "Ambient": "#0A0E18",
+      "OutdoorAmbient": "#121A2A",
+      "ColorShift_Top": "#3A4A8A",
+      "ColorShift_Bottom": "#0A0A12",
+      "ExposureCompensation": 0.15,
+      "EnvironmentDiffuseScale": 0.2,
+      "EnvironmentSpecularScale": 0.8,
+      "GlobalShadows": true,
+      "ShadowSoftness": 0.2,
+      "Atmosphere": {"Density": 0.4, "Offset": 0.2, "Color": "#1B2A4A", "Decay": "#0A0F1A", "Glare": 0.3, "Haze": 0.8},
+      "Bloom": {"Intensity": 0.7, "Size": 32, "Threshold": 1.6},
+      "ColorCorrection": {"Brightness": -0.02, "Contrast": 0.16, "Saturation": 0.1, "TintColor": "#C8D8FF"},
+      "SunRays": {"Intensity": 0.02, "Spread": 0.5}
+    },
+    "overcast": {
+      "ClockTime": 12.0,
+      "Brightness": 1.6,
+      "Ambient": "#8A8F96",
+      "OutdoorAmbient": "#A0A6AD",
+      "ColorShift_Top": "#C8CDD4",
+      "ColorShift_Bottom": "#5A5F66",
+      "ExposureCompensation": 0.0,
+      "EnvironmentDiffuseScale": 0.6,
+      "EnvironmentSpecularScale": 0.3,
+      "GlobalShadows": true,
+      "ShadowSoftness": 0.6,
+      "Atmosphere": {"Density": 0.45, "Offset": 0.0, "Color": "#B8BEC6", "Decay": "#6A7078", "Glare": 0.05, "Haze": 1.6},
+      "Bloom": {"Intensity": 0.2, "Size": 20, "Threshold": 2.2},
+      "ColorCorrection": {"Brightness": 0.0, "Contrast": 0.04, "Saturation": -0.08, "TintColor": "#E8EEF5"},
+      "SunRays": {"Intensity": 0.02, "Spread": 0.6}
+    },
+    "volcanic": {
+      "ClockTime": 19.4,
+      "Brightness": 1.4,
+      "Ambient": "#2A1510",
+      "OutdoorAmbient": "#3A1A12",
+      "ColorShift_Top": "#FF6A3A",
+      "ColorShift_Bottom": "#1A0806",
+      "ExposureCompensation": 0.2,
+      "EnvironmentDiffuseScale": 0.3,
+      "EnvironmentSpecularScale": 0.6,
+      "GlobalShadows": true,
+      "ShadowSoftness": 0.25,
+      "Atmosphere": {"Density": 0.5, "Offset": 0.15, "Color": "#5A2A1A", "Decay": "#1A0806", "Glare": 0.2, "Haze": 2.0},
+      "Bloom": {"Intensity": 0.8, "Size": 28, "Threshold": 1.4},
+      "ColorCorrection": {"Brightness": 0.0, "Contrast": 0.18, "Saturation": 0.12, "TintColor": "#FFD0B0"},
+      "SunRays": {"Intensity": 0.12, "Spread": 1.0}
+    },
+    "clean_studio": {
+      "ClockTime": 13.0,
+      "Brightness": 2.5,
+      "Ambient": "#B8C4D4",
+      "OutdoorAmbient": "#D0D8E4",
+      "ColorShift_Top": "#FFFFFF",
+      "ColorShift_Bottom": "#A0AAB8",
+      "ExposureCompensation": 0.0,
+      "EnvironmentDiffuseScale": 0.5,
+      "EnvironmentSpecularScale": 0.4,
+      "GlobalShadows": true,
+      "ShadowSoftness": 0.4,
+      "Atmosphere": {"Density": 0.15, "Offset": 0.0, "Color": "#DCE6F2", "Decay": "#A0AAB8", "Glare": 0.02, "Haze": 0.4},
+      "Bloom": {"Intensity": 0.25, "Size": 20, "Threshold": 2.0},
+      "ColorCorrection": {"Brightness": 0.02, "Contrast": 0.05, "Saturation": 0.0, "TintColor": "#FFFFFF"},
+      "SunRays": {"Intensity": 0.03, "Spread": 0.5}
+    }
+  }
+}
