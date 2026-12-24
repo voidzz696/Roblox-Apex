@@ -351,7 +351,7 @@ if (fs.existsSync(skillPath)) {
     const name = front[1].match(/^name:\s*(.+)$/m);
     const desc = front[1].match(/^description:\s*(.+)$/m);
     if (!name) fail('frontmatter has no name');
-    else if (name[1].trim() !== path.basename(ROOT)) fail(`frontmatter name "${name[1].trim()}" does not match folder`);
+    else if (name[1].trim() !== path.basename(ROOT)) fail(`frontmatter name "${name[1].trim()}" does not match folder "${path.basename(ROOT)}"`);
     else pass('frontmatter name matches folder');
     if (!desc) fail('frontmatter has no description');
     else if (desc[1].trim().length < 120) warn('description is short; triggering may be weak');
