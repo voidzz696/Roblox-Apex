@@ -42,7 +42,7 @@ jobs:
         run: node scripts/package_skill.mjs
 
       - name: Upload skill archive
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: roblox-apex_skill_node_${{ matrix.node }}
           path: dist/roblox-apex.skill
